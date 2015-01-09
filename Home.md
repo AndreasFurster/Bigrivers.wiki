@@ -8,7 +8,6 @@ Pagina's voor het Aanmaken, Wijzigen en Zoeken van Sponsors:
 - Toevoegen door Admin
 - Wijzigen door Sponsor
 - Wijzigen door Admin
-- Zoeken door Bezoeker
 
 Pagina's voor het Aanmaken, Wijzigen en Zoeken van Evenementen:    
 - Toevoegen door Admin
