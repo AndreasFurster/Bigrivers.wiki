@@ -5,6 +5,7 @@ Hij start de beheerders-applicatie en maakt een nieuwe artiest aan door een form
 Gegevens van de band:    
 **Naam**: Blues Brothers    
 **Genre**: Blues    
+**Omschrijving**: De Blues Brothers zijn een nieuw lokale band die is gestart door 3 broers in 2011. Ze hebben vorig jaar hun eerste album uitgebracht en dit jaar wordt hun eerste keer bij BigRivers.
 **Website**: https://www.thebluesbrothersmusic.nl/    
 **Faceboook**: https://www.facebook.com/the.blues.brothers.music    
 
