@@ -1,4 +1,4 @@
-Bezoeker willen artiesten opzoeken op verschillende manieren en ook via meerdere platformen.    
+Bezoeker willen artiesten opzoeken op verschillende manieren.    
 - Een bezoeker wilt alle artiesten opzoeken die er komen tijdens het hele evenement.    
 - Een bezoeker wilt alle artiesten van een specifieke genre opzoeken die er komen tijdens het hele evenement.    
 - Een bezoeker wilt alle artiesten opzoeken die er komen tijdens een specifieke dag van het evenement.    
