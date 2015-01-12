@@ -1,6 +1,6 @@
 Bezoekers willen artiesten opzoeken op verschillende manieren.    
-- Een bezoeker wilt alle artiesten opzoeken die er komen tijdens het hele evenement.    
-- Een bezoeker wilt alle artiesten van een specifieke genre opzoeken die er komen tijdens het hele evenement.    
-- Een bezoeker wilt alle artiesten opzoeken die er komen tijdens een specifieke dag van het evenement.    
-- Een bezoeker wilt alle artiesten van een specifieke genre opzoeken die er komen tijdens een specifieke dag van het evenement.    
-- Een bezoeker wilt alles weten van maar 1 artiest.
+- Een anonieme bezoeker kiest een evenement "Big Rivers Muziek 2015" en krijgt een lijst te zien die bestaat uit kleine foto's en de artiestennaam (met eventueel een genre of korte beschrijving op de 2e regel), de lijst is gesorteerd op artiestennaam en er is paginering zodat er artiesten 1-20 op de eerste pagina, 21-40 op de tweede pagina komen (enzovoorts).     Benodigde data uit de webservice: evenement_id, evenement_naam, artiest_id, artiest_naam, artiest_genre_id, artiest_genre_naam, artiest_korte_beschrijving, een list met <optreden> objecten met voor elk object: optreden_id, optreden_datum_tijd, podium_id, podium_naam.
+- Een anonieme bezoeker kiest een evenement "Big Rivers Muziek 2015", en kiest een genre "Blues", en krijgt een lijst te zien van alle artiesten
+- Een anonieme bezoeker wil alle artiesten opzoeken die er komen tijdens een specifieke dag van het evenement.    
+- Een anonieme bezoeker wil alle artiesten van een specifieke genre opzoeken die er komen tijdens een specifieke dag van het evenement.    
+- Een anonieme bezoeker wilt alles weten van maar 1 artiest.
